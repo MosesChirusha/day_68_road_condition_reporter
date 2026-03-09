@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 68 · road condition reporter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Road condition reporter
+            <span>infrastructure</span>
+        </h1>
+        <div class="sub">
+            report potholes, flooding, or cracks – add a location tag
+        </div>
+
+        <!-- add report form -->
+        <div class="add-panel">
+            <div class="form-row">
+                <div class="field">
+                    <label>issue type</label>
+                    <select id="issueType">
+                        <option value="Pothole">Pothole</option>
+                        <option value="Flooding">Flooding</option>
+                        <option value="Crack">Crack</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>location</label>
+                    <input type="text" id="location" placeholder="e.g. Main St & 5th Ave">
+                </div>
+                <div class="field large">
+                    <label>description (optional)</label>
+                    <textarea id="description" placeholder="size, severity, etc."></textarea>
+                </div>
+                <button class="btn" id="addBtn">add report</button>
+            </div>
+        </div>
+
+        <!-- stats bar -->
+        <div class="stats-bar">
+            <span>total reports: <span id="reportCount">0</span></span>
+            <button class="btn outline small" id="clearAllBtn">clear all</button>
+        </div>
+
+        <!-- reports list -->
+        <div id="reportsContainer" class="reports-list">
+            <!-- dynamic -->
+        </div>
+
+        <div class="footer-note">
+            day 68 of #90DaysChallenge — keep your community informed
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
